@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Venantius Cyra S | Data Science Portfolio</title>
+    <meta name="description" content="Professional data science portfolio showcasing machine learning, AI, and analytics projects">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#1d4ed8",
+                        secondary: "#1e3a8a",
+                        accent: "#60a5fa",
+                        dark: "#0b1120",
+                        light: "#eff6ff"
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .skill-bar {
+            transition: width 1.5s ease-in-out;
+        }
+
+        body {
+            transition: opacity 0.4s ease, transform 0.4s ease;
+        }
+
+        body.page-transitioning {
+            opacity: 0;
+            transform: translateY(10px);
+        }
+    </style>
+</head>
+<body class="font-sans bg-light text-dark">
+    <!-- Navigation -->
+    <header class="fixed w-full bg-light shadow-sm z-50">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <a href="#home" class="text-2xl font-bold text-primary">VC</a>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="hover:text-primary transition">Home</a>
+                    <a href="#about" class="hover:text-primary transition">About</a>
+                    <a href="#skills" class="hover:text-primary transition">Skills</a>
+                    <a href="#projects" class="hover:text-primary transition">Projects</a>
+                    <a href="#contact" class="hover:text-primary transition">Contact</a>
+                </div>
+                <button class="md:hidden focus:outline-none" id="menu-toggle">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+            <div class="md:hidden hidden mt-4" id="mobile-menu">
+                <a href="#home" class="block py-2 hover:text-primary">Home</a>
+                <a href="#about" class="block py-2 hover:text-primary">About</a>
+                <a href="#skills" class="block py-2 hover:text-primary">Skills</a>
+                <a href="#projects" class="block py-2 hover:text-primary">Projects</a>
+                <a href="#contact" class="block py-2 hover:text-primary">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center pt-20">
+        <div class="container mx-auto px-6 py-12 md:py-24">
+            <div class="slide-container relative w-full overflow-hidden">
+                <div class="slides flex transition-transform duration-500 ease-in-out">
+                    <!-- Slide 1 -->
+                    <div class="slide min-w-full flex flex-col md:flex-row items-center">
+                        <div class="md:w-1/2 mb-12 md:mb-0">
+                            <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
+                                Hi, I'm <span class="text-primary">Venantius Cyra S</span>
+                            </h1>
+                            <h2 class="text-2xl md:text-3xl mb-6">Data Scientist & ML Engineer</h2>
+                            <p class="text-lg mb-8 max-w-lg">
+                                I transform raw data into actionable insights using machine learning,
+                                statistical analysis, and data visualization.
+                            </p>
+                            <div class="flex space-x-4">
+                                <a href="#projects" class="bg-primary hover:bg-secondary text-white px-6 py-3 rounded-lg transition">View My Work</a>
+                                <a href="#contact" class="border-2 border-primary text-primary hover:bg-primary hover:text-white px-6 py-3 rounded-lg transition">Contact Me</a>
+                            </div>
+                        </div>
+                        <div class="md:w-1/2 flex justify-center">
+                            <div class="relative">
+                                <div class="w-64 h-64 md:w-80 md:h-80 bg-primary rounded-full overflow-hidden border-4 border-white shadow-xl">
+                                    <!-- CHANGE THIS SRC TO THE EXACT URL THAT WORKED IN YOUR TEST TAB -->
+                                    <img src="assets\Venan-3.jpg"
+                                         alt="Venantius Cyra S portrait"
+                                         class="w-full h-full object-cover">
+                                </div>
+                                <div class="absolute -bottom-1 -right-4 bg-accent text-white px-4 py-2 rounded-lg shadow-lg text-sm md:text-base">
+                                    <span class="font-bold">Available for new projects</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide Controls -->
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-light">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12">About <span class="text-primary">Me</span></h2>
+
+        <div class="max-w-3xl mx-auto text-center">
+            <p class="text-lg mb-6 text-justify">
+                Curiosity drives everything I build from exploring raw data to shaping full ML systems. 
+                Solving complex problems with machine learning is where I do my best work. 
+                
+            <p class="text-lg mb-6 text-justify">
+                I build models and pipelines that stay reliable under pressure, scale with growing data, and turn uncertainty into decisions teams can trust. 
+                I focus on delivering machine learning solutions that are practical, production-ready, and genuinely improve how products perform.
+            </p>
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8 text-left sm:text-center">
+                <div class="flex items-center justify-center">
+                    <i class="fas fa-check text-accent mr-2"></i>
+                    <span>Problem Solving</span>
+                </div>
+                <div class="flex items-center justify-center">
+                    <i class="fas fa-check text-accent mr-2"></i>
+                    <span>Clean Code</span>
+                </div>
+                <div class="flex items-center justify-center">
+                    <i class="fas fa-check text-accent mr-2"></i>
+                    <span>Automation</span>
+                </div>
+                <div class="flex items-center justify-center">
+                    <i class="fas fa-check text-accent mr-2"></i>
+                    <span>Team Collaboration</span>
+                </div>
+            </div>
+            <a href="assets/VenantiusCyraS.pdf" 
+   download="VenantiusCyraS.pdf"
+   class="inline-flex items-center bg-primary hover:bg-secondary text-white 
+          px-8 py-4 text-lg rounded-lg transition font-semibold shadow-md">
+   Download CV <i class="fas fa-download ml-3"></i>
+</a>
+        </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-light">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-4">My <span class="text-primary">Skills</span></h2>
+            <p class="text-center text-lg mb-12 max-w-2xl mx-auto">
+                I've worked with a variety of technologies in the web development world. Here are my core competencies.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-4 md:gap-6 lg:gap-8">
+                <!-- Data Science Skills -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-4 flex items-center">
+                        <i class="fas fa-chart-line text-primary mr-2"></i> Data Science
+                    </h3>
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>Python</span>
+                                <span>98%</span>
+                            </div>
+                            <div class="w-full bg-white border border-blue-200 rounded-full h-2.5 overflow-hidden skill-bar-container">
+                                <div class="bg-primary h-2.5 rounded-full skill-bar w-0" data-percent="98%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>Machine Learning</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="w-full bg-white border border-blue-200 rounded-full h-2.5 overflow-hidden skill-bar-container">
+                                <div class="bg-primary h-2.5 rounded-full skill-bar w-0" data-percent="95%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>Data Visualization</span>
+                                <span>92%</span>
+                            </div>
+                            <div class="w-full bg-white border border-blue-200 rounded-full h-2.5 overflow-hidden skill-bar-container">
+                                <div class="bg-primary h-2.5 rounded-full skill-bar w-0" data-percent="92%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>Statistical Analysis</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="w-full bg-white border border-blue-200 rounded-full h-2.5 overflow-hidden skill-bar-container">
+                                <div class="bg-primary h-2.5 rounded-full skill-bar w-0" data-percent="90%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Tools & Technologies -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-4 flex items-center">
+                        <i class="fas fa-tools text-primary mr-2"></i> Tools & Technologies
+                    </h3>
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>Pandas/Numpy</span>
+                                <span>97%</span>
+                            </div>
+                            <div class="w-full bg-white border border-blue-200 rounded-full h-2.5 overflow-hidden skill-bar-container">
+                                <div class="bg-primary h-2.5 rounded-full skill-bar w-0" data-percent="97%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>TensorFlow/PyTorch</span>
+                                <span>50%</span>
+                            </div>
+                            <div class="w-full bg-white border border-blue-200 rounded-full h-2.5 overflow-hidden skill-bar-container">
+                                <div class="bg-primary h-2.5 rounded-full skill-bar w-0" data-percent="50%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>SQL</span>
+                                <span>96%</span>
+                            </div>
+                            <div class="w-full bg-white border border-blue-200 rounded-full h-2.5 overflow-hidden skill-bar-container">
+                                <div class="bg-primary h-2.5 rounded-full skill-bar w-0" data-percent="96%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>Excel</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="w-full bg-white border border-blue-200 rounded-full h-2.5 overflow-hidden skill-bar-container">
+                                <div class="bg-primary h-2.5 rounded-full skill-bar w-0" data-percent="95%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>Power BI</span>
+                                <span>94%</span>
+                            </div>
+                            <div class="w-full bg-white border border-blue-200 rounded-full h-2.5 overflow-hidden skill-bar-container">
+                                <div class="bg-primary h-2.5 rounded-full skill-bar w-0" data-percent="94%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Other Skills -->
+            <div class="mt-8 grid grid-cols-2 xs:grid-cols-3 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-6 gap-2 sm:gap-3 md:gap-4">
+                <div class="bg-white p-4 rounded-lg shadow-sm flex flex-col items-center">
+                    <i class="fab fa-python text-3xl text-primary mb-2"></i>
+                    <span>Python</span>
+                </div>
+                <div class="bg-white p-4 rounded-lg shadow-sm flex flex-col items-center">
+                    <i class="fas fa-brain text-3xl text-primary mb-2"></i>
+                    <span>AI/ML</span>
+                </div>
+                <div class="bg-white p-4 rounded-lg shadow-sm flex flex-col items-center">
+                    <i class="fas fa-database text-3xl text-primary mb-2"></i>
+                    <span>SQL</span>
+                </div>
+                <div class="bg-white p-4 rounded-lg shadow-sm flex flex-col items-center">
+                    <i class="fas fa-chart-bar text-3xl text-primary mb-2"></i>
+                    <span>Tableau</span>
+                </div>
+                <div class="bg-white p-4 rounded-lg shadow-sm flex flex-col items-center">
+                    <i class="fab fa-aws text-3xl text-primary mb-2"></i>
+                    <span>AWS</span>
+                </div>
+                <div class="bg-white p-4 rounded-lg shadow-sm flex flex-col items-center">
+                    <i class="fas fa-cloud text-3xl text-primary mb-2"></i>
+                    <span>Spark</span>
+                </div>
+                <div class="bg-white p-4 rounded-lg shadow-sm flex flex-col items-center">
+                    <i class="fas fa-file-excel text-3xl text-primary mb-2"></i>
+                    <span>Excel</span>
+                </div>
+                <div class="bg-white p-4 rounded-lg shadow-sm flex flex-col items-center">
+                    <i class="fas fa-chart-pie text-3xl text-primary mb-2"></i>
+                    <span>Power BI</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- (Projects, Contact, Footer, and scripts can remain as in your last working version) -->
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const links = document.querySelectorAll('a[href^="#"]');
+        const transitionDuration = 400;
+
+        links.forEach(link => {
+          link.addEventListener("click", function (e) {
+            const href = this.getAttribute("href");
+            if (!href || href === "#") return;
+
+            const targetId = href.substring(1);
+            const target = document.getElementById(targetId);
+            if (!target) return;
+
+            e.preventDefault();
+            document.body.classList.add("page-transitioning");
+
+            setTimeout(() => {
+              target.scrollIntoView({ behavior: "smooth", block: "start" });
+              setTimeout(() => {
+                document.body.classList.remove("page-transitioning");
+              }, transitionDuration);
+            }, 150);
+          });
+        });
+
+        const skillBars = document.querySelectorAll(".skill-bar");
+        skillBars.forEach(bar => { bar.style.width = "0%"; });
+
+        const observer = new IntersectionObserver(
+          entries => {
+            entries.forEach(entry => {
+              if (entry.isIntersecting) {
+                const bar = entry.target;
+                const percent = bar.dataset.percent || "0%";
+                bar.style.width = percent;
+                observer.unobserve(bar);
+              }
+            });
+          },
+          { threshold: 0.3 }
+        );
+
+        skillBars.forEach(bar => observer.observe(bar));
+      });
+    </script>
+</body>
+</html>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-light">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-4">Featured <span class="text-primary">Projects</span></h2>
+            <p class="text-center text-lg mb-8 max-w-2xl mx-auto">
+                Here are some of my recent projects. Each one was built to solve a specific problem or explore new technologies.
+            </p>
+            
+            <div class="flex flex-wrap justify-center gap-2 mb-12">
+                <button class="project-filter px-4 py-2 rounded-full bg-primary text-white transition" data-filter="all">All Projects</button>
+                <button class="project-filter px-4 py-2 rounded-full bg-white border border-primary text-primary hover:bg-primary hover:text-white transition" data-filter="python">Python</button>
+                <button class="project-filter px-4 py-2 rounded-full bg-white border border-primary text-primary hover:bg-primary hover:text-white transition" data-filter="sql">SQL</button>
+                <button class="project-filter px-4 py-2 rounded-full bg-white border border-primary text-primary hover:bg-primary hover:text-white transition" data-filter="excel">Excel</button>
+                <button class="project-filter px-4 py-2 rounded-full bg-white border border-primary text-primary hover:bg-primary hover:text-white transition" data-filter="viz">Data Viz</button>
+                <button class="project-filter px-4 py-2 rounded-full bg-white border border-primary text-primary hover:bg-primary hover:text-white transition" data-filter="ml">Machine Learning</button>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 lg:gap-8">
+                <!-- Project 1 -->
+                <div class="project-card bg-white rounded-lg overflow-hidden shadow-md" data-categories="sql">
+                    <img src="assets/project_images/ecommerce_project.jpg" alt="E-Commerce Revenue & Customer Behavior Analytics" class="w-full h-40 sm:h-48 md:h-56 lg:h-64 object-cover" loading="lazy">
+                    <div class="project-card-content p-6">
+                        <h3 class="text-xl font-semibold mb-2">E-Commerce Revenue & Customer Behavior Analytics</h3>
+                        <p class="text-gray-600 mb-4">
+                            End-to-end SQL project analyzing revenue, customer behavior, retention, funnel performance, LTV, RFM segmentation, and product affinity using the Olist E-commerce dataset. 
+                            Includes advanced SQL and business-ready insights.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-primary bg-opacity-10 text-primary px-3 py-1 rounded-full text-sm">CTEs</span>
+                            <span class="bg-primary bg-opacity-10 text-primary px-3 py-1 rounded-full text-sm">Window Functions</span>
+                            <span class="bg-primary bg-opacity-10 text-primary px-3 py-1 rounded-full text-sm">Views</span>
+                        </div>
+                        <div class="flex space-x-3">
+                            <a href="https://github.com/venantiuscyra4/olist_analysis-ecommerce-sql-analysis-" class="text-primary hover:text-secondary flex items-center">
+                                <i class="fab fa-github mr-1"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="project-card bg-white rounded-lg overflow-hidden shadow-md" data-categories="excel">
+                    <img src="assets/project_images/BMW_Sales.webp" alt="BMW Sales Dashboard" class="w-full h-40 sm:h-48 md:h-56 lg:h-64 object-cover" loading="lazy">
+                    <div class="project-card-content p-6">
+                        <h3 class="text-xl font-semibold mb-2">BMW Sales Dashboard</h3>
+                        <p class="text-gray-600 mb-4">
+                            Excel dashboard of BMW sales data (2010–2024).
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-primary bg-opacity-10 text-primary px-3 py-1 rounded-full text-sm">Slicer</span>
+                            <span class="bg-primary bg-opacity-10 text-primary px-3 py-1 rounded-full text-sm">Data Visualization</span>
+                        </div>
+                        <div class="flex space-x-3">
+                            <a href="https://github.com/venantiuscyra4/BMW-sales-dashboard" class="text-primary hover:text-secondary flex items-center">
+                                <i class="fab fa-github mr-1"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="project-card bg-white rounded-lg overflow-hidden shadow-md" data-categories="excel">
+                    <img src="assets\project_images\toyota_corolla.jpg" alt="Toyota Corolla Analytics Dashboard" class="w-full h-40 sm:h-48 md:h-56 lg:h-64 object-cover" loading="lazy">
+                    <div class="project-card-content p-6">
+                        <h3 class="text-xl font-semibold mb-2">Toyota Corolla Analytics Dashboard</h3>
+                        <p class="text-gray-600 mb-4">
+                            An interactive Excel dashboard built from a detailed dataset of Toyota Corolla vehicles, including pricing, predicted values, manufacturing details, specifications, and equipment features. The goal is to help users quickly analyze price gaps, underpriced cars, feature impacts on value, and vehicle specifications.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-primary bg-opacity-10 text-primary px-3 py-1 rounded-full text-sm">Excel</span>
+                            <span class="bg-primary bg-opacity-10 text-primary px-3 py-1 rounded-full text-sm">Trendlines</span>
+                            <span class="bg-primary bg-opacity-10 text-primary px-3 py-1 rounded-full text-sm">Predictions</span>
+                        </div>
+                        <div class="flex space-x-3">
+                            <a href="https://github.com/venantiuscyra4/Toyota-Corolla-Analytics-Dashboard/tree/main" class="text-primary hover:text-secondary flex items-center">
+                                <i class="fab fa-github mr-1"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#" class="inline-flex items-center text-primary font-medium hover:text-secondary">
+                    View All Projects <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-light">
+        
+                
+                <div class="md:w-1/2">
+                    <div class="bg-white p-8 rounded-lg shadow-md h-full">
+                        <h3 class="text-xl font-semibold mb-6">Contact Information</h3>
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <i class="fas fa-envelope text-primary text-xl mt-1 mr-4"></i>
+                                <div>
+                                    <h4 class="font-medium">Email</h4>
+                                    <a href="venantiuscyra8@example.com" class="text-gray-600 hover:text-primary">venantiuscyra4@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-phone-alt text-primary text-xl mt-1 mr-4"></i>
+                                <div>
+                                    <h4 class="font-medium">Phone</h4>
+                                    <a href="tel:+91 6362003638" class="text-gray-600 hover:text-primary">+91 6362003638</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-map-marker-alt text-primary text-xl mt-1 mr-4"></i>
+                                <div>
+                                    <h4 class="font-medium">Location</h4>
+                                    <p class="text-gray-600">Bangalore, Karnataka, India</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-8">
+                            <h4 class="font-medium mb-4">Follow Me</h4>
+                            <div class="flex space-x-4">
+                                <a href="https://github.com/venantiuscyra4" class="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-gray-600 hover:bg-primary hover:text-white transition">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="https://www.linkedin.com/in/venantiuscyra/" class="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-gray-600 hover:bg-primary hover:text-white transition">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <a href="#home" class="text-2xl font-bold text-white">Venantius Cyra S</a>
+                    <p class="mt-2 text-gray-400">Data Scientist & ML Engineer</p>
+                </div>
+                <div class="flex flex-col items-center md:items-end">
+                    <div class="flex space-x-6 mb-4">
+                        <a href="#home" class="hover:text-accent transition">Home</a>
+                        <a href="#about" class="hover:text-accent transition">About</a>
+                        <a href="#skills" class="hover:text-accent transition">Skills</a>
+                        <a href="#projects" class="hover:text-accent transition">Projects</a>
+                        <a href="#contact" class="hover:text-accent transition">Contact</a>
+                    </div>
+                    <p class="text-gray-400 text-sm">© 2025 Venantius Cyra S. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Page transition + skill bar animation + project filters -->
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        /* Fade transition between sections */
+        const links = document.querySelectorAll('a[href^="#"]');
+        const transitionDuration = 400; // ms
+
+        links.forEach(link => {
+          link.addEventListener("click", function (e) {
+            const href = this.getAttribute("href");
+            if (!href || href === "#") return;
+
+            const targetId = href.substring(1);
+            const target = document.getElementById(targetId);
+            if (!target) return;
+
+            e.preventDefault();
+
+            // Fade out
+            document.body.classList.add("page-transitioning");
+
+            setTimeout(() => {
+              target.scrollIntoView({ behavior: "smooth", block: "start" });
+
+              // Remove class after transition
+              setTimeout(() => {
+                document.body.classList.remove("page-transitioning");
+              }, transitionDuration);
+            }, 150);
+          });
+        });
+
+        /* Skill bar animation when skills section is visible */
+        const skillBars = document.querySelectorAll(".skill-bar");
+
+        // Start at 0%
+        skillBars.forEach(bar => {
+          bar.style.width = "0%";
+        });
+
+        const observer = new IntersectionObserver(
+          entries => {
+            entries.forEach(entry => {
+              if (entry.isIntersecting) {
+                const bar = entry.target;
+                const percent = bar.dataset.percent || "0%";
+                bar.style.width = percent;
+                observer.unobserve(bar);
+              }
+            });
+          },
+          { threshold: 0.3 }
+        );
+
+        skillBars.forEach(bar => observer.observe(bar));
+
+        /* Project filters */
+        const filterButtons = document.querySelectorAll(".project-filter");
+        const projectCards = document.querySelectorAll(".project-card");
+
+        filterButtons.forEach(button => {
+          button.addEventListener("click", () => {
+            const filter = button.dataset.filter;
+
+            // Update active button styles
+            filterButtons.forEach(btn => {
+              btn.classList.remove("bg-primary", "text-white");
+              btn.classList.add("bg-white", "text-primary");
+            });
+            button.classList.remove("bg-white", "text-primary");
+            button.classList.add("bg-primary", "text-white");
+
+            // Show / hide cards
+            projectCards.forEach(card => {
+              const categories = (card.dataset.categories || "").split(" ");
+              if (filter === "all" || categories.includes(filter)) {
+                card.classList.remove("hidden");
+              } else {
+                card.classList.add("hidden");
+              }
+            });
+          });
+        });
+      });
+    </script>
+</body>
+</html>
